@@ -1,0 +1,16 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "outDir": "dist",
+    "composite": true,
+    "baseUrl": ".",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "paths": {
+      "@siteforge/shared": ["./src"],
+      "@siteforge/shared/*": ["./src/*"]
+    }
+  },
+  "include": ["src", "src/dtos", "src/interfaces"],
+  "exclude": ["node_modules", "dist"]
+}

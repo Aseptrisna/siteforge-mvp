@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "strict": true,
+    "moduleResolution": "node",
+    "esModuleInterop": true
+  },
+  "files": [],
+  "references": [
+    { "path": "apps/api" },
+    { "path": "apps/admin" },
+    { "path": "apps/worker" },
+    { "path": "packages/shared" }
+  ]
+}

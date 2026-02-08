@@ -1,0 +1,13 @@
+name = "siteforge-worker"
+main = "src/index.ts"
+compatibility_date = "2023-10-30"
+
+# This is a placeholder for local dev.
+# In a real scenario, you would have separate envs.
+[vars]
+R2_BUCKET_NAME = "siteforge-sites"
+CLOUDFLARE_ACCOUNT_ID = "your-account-id" # TODO: Replace with your Cloudflare Account ID
+
+[[r2_buckets]]
+binding = "SITES_BUCKET"
+bucket_name = "siteforge-sites"

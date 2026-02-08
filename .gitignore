@@ -1,0 +1,41 @@
+# Node.js
+node_modules/
+dist/
+build/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-store/
+.pnpm-debug.log
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/        # Optional: uncomment if you want to ignore VS Code settings
+.idea/
+
+# macOS
+.DS_Store
+
+# Editor swap files
+*~
+#*#
+
+# NestJS specific
+.nest-cli.json
+apps/api/dist/
+
+# Vite specific
+apps/admin/dist/
+
+# Cloudflare Worker specific
+apps/worker/worker-typescript-temp-*.js
+
+# pnpm workspace specific (already covered by node_modules and dist but good to be explicit)
+# pnpm-workspace.yaml # This should be committed
+# .npmrc # This should be committed
+# pnpm-lock.yaml # This should be committed
